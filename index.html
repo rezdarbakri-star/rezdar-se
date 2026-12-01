@@ -38,7 +38,7 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero-bg" aria-hidden="true">
-        <video id="heroVid" autoplay muted loop playsinline preload="auto" poster="assets/img/hero-poster.jpg"></video>
+        <video id="heroVid" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto" poster="assets/img/hero-poster.jpg"></video>
         <script>(function(){var v=document.getElementById('heroVid'),m=window.matchMedia('(max-aspect-ratio: 1/1)').matches;v.poster=m?'assets/img/hero-poster-mobil.jpg':'assets/img/hero-poster.jpg';v.src=m?'assets/video/hero-mobil.mp4':'assets/video/hero.mp4';v.muted=true;v.setAttribute('muted','');v.defaultMuted=true;var p=function(){var q=v.play();if(q&&q.catch)q.catch(function(){});};p();v.addEventListener('loadeddata',p);document.addEventListener('visibilitychange',function(){if(!document.hidden)p();});['touchstart','click','scroll'].forEach(function(e){window.addEventListener(e,p,{once:true,passive:true});});})();</script>
   </div>
   <div class="wrap">
