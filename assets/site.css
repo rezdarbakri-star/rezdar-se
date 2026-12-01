@@ -378,3 +378,10 @@ body{font-size:16.5px}
 /* Språkväxel */
 .top nav a.lang{font-weight:700;font-size:.8rem;letter-spacing:.08em}
 @media (max-width:860px){.top nav a.lang{display:inline}}
+
+/* Ingen play-knapp på bakgrundsvideon, även när mobilen stoppar autostart */
+#heroVid::-webkit-media-controls,
+#heroVid::-webkit-media-controls-panel,
+#heroVid::-webkit-media-controls-overlay-play-button,
+#heroVid::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none;opacity:0!important}
+#heroVid{pointer-events:none}
